@@ -1,0 +1,14 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {
+    id 'com.android.application' version '8.4.0' apply false
+    id 'org.jetbrains.kotlin.android' version '1.9.20' apply false
+}
+
+// Move root build directory outside OneDrive to avoid file lock issues
+// Using layout.buildDirectory instead of deprecated buildDir property (Gradle 9.0 compatible)
+project.layout.buildDirectory.set(new File(System.getProperty("user.home"), ".android-builds/speak2journal/root"))
+
+tasks.register('clean', Delete) {
+    delete project.layout.buildDirectory
+}
+

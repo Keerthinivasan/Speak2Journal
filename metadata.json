@@ -1,0 +1,7 @@
+{
+  "name": "Speak2Journal",
+  "description": "Effortless voice-first journaling for busy professionals. Capture thoughts instantly and let AI organize them.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

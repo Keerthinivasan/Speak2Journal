@@ -1,0 +1,33 @@
+# Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.env.local
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db
